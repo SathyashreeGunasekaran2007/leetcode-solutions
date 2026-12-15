@@ -3,7 +3,7 @@ class Solution {
         int flower = 0;
         int bouquet = 0;
         for(int flowerDay : bloomDay){//if that flower is bloom
-            if(flowerDay <= day){
+            if(flowerDay <= day){//If the flowerday is 3 then it include 1 and 2 days it must also be included in count
                 flower++;
                 if(flower == k){//if you got k flowers adjacent increase bouquet count and make flower = 0 and repeat the iteration
                     bouquet++;
