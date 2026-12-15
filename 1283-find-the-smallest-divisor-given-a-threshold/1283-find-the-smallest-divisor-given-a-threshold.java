@@ -9,7 +9,7 @@ class Solution {
             int mid = left + (right - left) / 2;
             int ans = 0;
             for(int i = 0; i < nums.length; i++){
-                ans += (int) Math.ceil((double)nums[i]/mid);
+                ans += Math.ceil((double)nums[i]/mid);
             }
             if(ans <= threshold){//if the answer is less than the threshold move right to whether there is other smaller value
                 right = mid - 1;
