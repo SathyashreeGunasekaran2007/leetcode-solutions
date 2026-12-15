@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2187-minimum-time-to-complete-trips](https://github.com/SathyashreeGunasekaran2007/leetcode-solutions/tree/master/2187-minimum-time-to-complete-trips) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/SathyashreeGunasekaran2007/leetcode-solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2418-sort-the-people](https://github.com/SathyashreeGunasekaran2007/leetcode-solutions/tree/master/2418-sort-the-people) |
+| [2594-minimum-time-to-repair-cars](https://github.com/SathyashreeGunasekaran2007/leetcode-solutions/tree/master/2594-minimum-time-to-repair-cars) |
 | [3731-find-missing-elements](https://github.com/SathyashreeGunasekaran2007/leetcode-solutions/tree/master/3731-find-missing-elements) |
 ## Hash Table
 |  |
@@ -254,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/SathyashreeGunasekaran2007/leetcode-solutions/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [1898-maximum-number-of-removable-characters](https://github.com/SathyashreeGunasekaran2007/leetcode-solutions/tree/master/1898-maximum-number-of-removable-characters) |
 | [2187-minimum-time-to-complete-trips](https://github.com/SathyashreeGunasekaran2007/leetcode-solutions/tree/master/2187-minimum-time-to-complete-trips) |
+| [2594-minimum-time-to-repair-cars](https://github.com/SathyashreeGunasekaran2007/leetcode-solutions/tree/master/2594-minimum-time-to-repair-cars) |
 ## Sorting
 |  |
 | ------- |
