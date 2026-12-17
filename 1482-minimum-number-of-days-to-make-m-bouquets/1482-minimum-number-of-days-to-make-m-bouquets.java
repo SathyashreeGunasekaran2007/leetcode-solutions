@@ -1,13 +1,13 @@
 class Solution {
-    boolean isPossible(int[] bloomDay,int m, int k,int day){
+    boolean isPossible(int[] bloomDay, int m, int k, int day){
         int flower = 0;
         int bouquet = 0;
-        for(int flowerDay : bloomDay){//if that flower is bloom
-            if(flowerDay <= day){//If the flowerday is 3 then it include 1 and 2 days it must also be included in count
+        for(int flowerDay : bloomDay){
+            if(flowerDay <= day){
                 flower++;
-                if(flower == k){//if you got k flowers adjacent increase bouquet count and make flower = 0 and repeat the iteration
+                if(flower == k){
                     bouquet++;
-                    flower=0;
+                    flower = 0;
                 }
             }else{
                 flower = 0;
@@ -16,16 +16,18 @@ class Solution {
         return bouquet >= m;
     }
     public int minDays(int[] bloomDay, int m, int k) {
-        long required = (long)m * k;
-        if(required > bloomDay.length){//If the number of flowers is greater than the number of flowers then return -1
+        long required = (long)m*k;
+        if(required > bloomDay.length){
             return -1;
         }
-        int left = Integer.MAX_VALUE;
-        int right = Integer.MIN_VALUE;
-        for(int day : bloomDay){
-            left = Math.min(left,day);
-            right = Math.max(right,day);
+        int min = Integer.MAX_VALUE;
+        int max = Integer.MIN_VALUE;
+        for(int flower : bloomDay){
+            min = Math.min(min,flower);
+            max = Math.max(max,flower);
         }
+        int left = min;
+        int right = max;
         while(left <= right){
             int mid = left + (right - left) / 2;
             if(isPossible(bloomDay,m,k,mid)){
