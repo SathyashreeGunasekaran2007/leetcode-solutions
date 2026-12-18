@@ -13,6 +13,6 @@ class Solution {
             twosteps = onesteps;
             onesteps = current;
         }
-        return onesteps;   
+        return onesteps;
     }
 }
