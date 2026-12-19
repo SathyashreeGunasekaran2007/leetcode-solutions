@@ -1,18 +1,16 @@
 class Solution {
-    //DP
     int[] dp;
-    int help(int n){
-        if(n <= 1){
+    public int fib(int n) {
+        //Tabulation 
+        if(n == 0){
             return n;
         }
-        if(dp[n] != 0){//if dp[2] is already found don't find again and again directly return it
-            return dp[n];
+        dp = new int[n+1];
+        dp[0] = 0;
+        dp[1] = 1;
+        for(int i = 2; i <= n; i++){
+            dp[i] = dp[i-1] + dp[i-2];
         }
-        dp[n] = help(n-1) + help(n-2);
         return dp[n];
-    }
-    public int fib(int n) {
-        dp = new int[n + 1];
-        return help(n);
     }
 }
