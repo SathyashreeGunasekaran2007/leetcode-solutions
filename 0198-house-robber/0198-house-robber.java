@@ -4,11 +4,10 @@ class Solution {
     public int rob(int[] nums) {
         //Tabulation 
         int n = nums.length;
-        if(n == 1){
+        if(n == 1){//If there is only one house the dp[1] will not work so return nums[0];
             return nums[0];
         }
         dp = new int[n];
-        Arrays.fill(dp,-1);
         dp[0] = nums[0];
         dp[1] = Math.max(nums[0],nums[1]);
         for(int i = 2; i < n; i++){
