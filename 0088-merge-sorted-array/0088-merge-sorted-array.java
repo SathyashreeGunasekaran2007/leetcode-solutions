@@ -5,7 +5,7 @@ class Solution {
         int index = m + n - 1;
         while(left >= 0 && right >= 0){
             if(nums1[left] > nums2[right]){
-                nums1[index] = nums1[left];
+                nums1[index] = nums1[left]; 
                 left--;
                 index--;
             }else{
@@ -13,6 +13,11 @@ class Solution {
                 right--;
                 index--;
             }
+        }
+        while(left >= 0){
+            nums1[index] = nums1[left];
+            left--;
+            index--;
         }
         while(right >= 0){
             nums1[index] = nums2[right];
