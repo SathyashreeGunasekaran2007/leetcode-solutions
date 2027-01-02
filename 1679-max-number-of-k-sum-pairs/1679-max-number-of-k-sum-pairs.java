@@ -1,13 +1,11 @@
-import java.util.Arrays;
 class Solution {
     public int maxOperations(int[] nums, int k) {
-        Arrays.sort(nums);        
-        int count = 0;
+        Arrays.sort(nums);
         int left = 0;
         int right = nums.length - 1;
-        int sum = 0;
+        int count = 0;
         while(left < right){
-            sum = nums[left] + nums[right];
+            int sum = nums[left] + nums[right];
             if(sum == k){
                 count++;
                 left++;
